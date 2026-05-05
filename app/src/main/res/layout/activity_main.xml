@@ -1,0 +1,470 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_root_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_focus_night"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="false">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/screen_padding">
+
+            <LinearLayout
+                android:id="@+id/card_main_header"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_auth_card"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="@dimen/space_large">
+
+                <ImageView
+                    android:layout_width="@dimen/dashboard_icon_container_size"
+                    android:layout_height="@dimen/dashboard_icon_container_size"
+                    android:background="@drawable/bg_icon_container"
+                    android:contentDescription="@string/cd_app_logo"
+                    android:padding="@dimen/space_medium"
+                    android:src="@drawable/workspace_premium" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/space_medium"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/main_top_header"
+                        style="@style/EcoBright.Text.Title"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/app_name" />
+
+                    <TextView
+                        android:id="@+id/tv_main_header_subtitle"
+                        style="@style/EcoBright.Text.Caption"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_xsmall"
+                        android:text="@string/main_premium_subtitle" />
+
+                    <TextView
+                        android:id="@+id/tv_main_zen_status"
+                        style="@style/EcoBright.Text.Highlight"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_xsmall"
+                        android:text="@string/study_zone_active_college" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/card_main_resume_focus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_large"
+                android:background="@drawable/bg_auth_card"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="@dimen/card_padding">
+
+                <ImageView
+                    android:layout_width="@dimen/icon_container_small"
+                    android:layout_height="@dimen/icon_container_small"
+                    android:background="@drawable/bg_icon_container"
+                    android:contentDescription="@string/cd_focus_timer"
+                    android:padding="@dimen/space_small"
+                    android:src="@drawable/timer" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/space_medium"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/EcoBright.Text.SectionLabel"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/main_resume_focus_title" />
+
+                    <TextView
+                        android:id="@+id/tv_main_active_task"
+                        style="@style/EcoBright.Text.RowTitle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_xsmall"
+                        android:text="@string/main_no_active_session" />
+
+                    <TextView
+                        android:id="@+id/tv_main_resume_summary"
+                        style="@style/EcoBright.Text.Caption"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_xsmall"
+                        android:text="@string/main_resume_default_summary" />
+
+                </LinearLayout>
+
+                <ImageView
+                    android:layout_width="@dimen/action_icon_size"
+                    android:layout_height="@dimen/action_icon_size"
+                    android:contentDescription="@string/cd_open"
+                    android:src="@drawable/arrow_forward" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/card_main_quick_start"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_medium"
+                android:background="@drawable/bg_auth_card"
+                android:orientation="vertical"
+                android:padding="@dimen/space_large">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="@dimen/icon_container_small"
+                        android:layout_height="@dimen/icon_container_small"
+                        android:background="@drawable/bg_icon_container"
+                        android:contentDescription="@string/cd_start_timer"
+                        android:padding="@dimen/space_small"
+                        android:src="@drawable/play" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/space_medium"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            style="@style/EcoBright.Text.SectionLabel"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/main_quick_start_title" />
+
+                        <TextView
+                            style="@style/EcoBright.Text.Caption"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/space_xsmall"
+                            android:text="@string/main_quick_start_subtitle" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btn_main_quick_start_focus"
+                    style="@style/EcoBright.Button.Primary"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/auth_button_height"
+                    android:layout_marginTop="@dimen/space_medium"
+                    android:text="@string/main_quick_start_button" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/card_main_today_focus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_medium"
+                android:background="@drawable/bg_auth_card"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="@dimen/card_padding">
+
+                <ImageView
+                    android:layout_width="@dimen/icon_container_small"
+                    android:layout_height="@dimen/icon_container_small"
+                    android:background="@drawable/bg_icon_container"
+                    android:contentDescription="@string/cd_analytics"
+                    android:padding="@dimen/space_small"
+                    android:src="@drawable/bar_chart" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/space_medium"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/EcoBright.Text.SectionLabel"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/main_today_focus_short_title" />
+
+                    <TextView
+                        android:id="@+id/tv_main_today_focus_minutes"
+                        style="@style/EcoBright.Text.Metric"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_xsmall"
+                        android:text="@string/main_today_focus_default"
+                        android:textColor="@color/ecobright_primary" />
+
+                    <TextView
+                        style="@style/EcoBright.Text.Caption"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_xsmall"
+                        android:text="@string/main_minutes_focused" />
+
+                </LinearLayout>
+
+                <ImageView
+                    android:layout_width="@dimen/action_icon_size"
+                    android:layout_height="@dimen/action_icon_size"
+                    android:contentDescription="@string/cd_open"
+                    android:src="@drawable/arrow_forward" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/card_main_focus_score_today"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_medium"
+                android:background="@drawable/bg_auth_card"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="@dimen/card_padding">
+
+                <ImageView
+                    android:layout_width="@dimen/icon_container_small"
+                    android:layout_height="@dimen/icon_container_small"
+                    android:background="@drawable/bg_icon_container"
+                    android:contentDescription="@string/cd_focus_score"
+                    android:padding="@dimen/space_small"
+                    android:src="@drawable/trending_up" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/space_medium"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/EcoBright.Text.SectionLabel"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/main_focus_score_today_title" />
+
+                    <TextView
+                        android:id="@+id/tv_main_today_focus_score"
+                        style="@style/EcoBright.Text.Metric"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_xsmall"
+                        android:text="@string/focus_score_dummy_value"
+                        android:textColor="@color/ecobright_primary" />
+
+                </LinearLayout>
+
+                <ImageView
+                    android:layout_width="@dimen/action_icon_size"
+                    android:layout_height="@dimen/action_icon_size"
+                    android:contentDescription="@string/cd_open"
+                    android:src="@drawable/arrow_forward" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/card_main_quick_actions"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_medium"
+                android:background="@drawable/bg_auth_card"
+                android:orientation="vertical"
+                android:padding="@dimen/card_padding">
+
+                <TextView
+                    style="@style/EcoBright.Text.SectionLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/main_quick_actions_title" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_small"
+                    android:baselineAligned="false"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/action_main_start_focus"
+                        style="@style/EcoBright.Text.Chip"
+                        android:layout_width="0dp"
+                        android:layout_height="@dimen/setting_row_height"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_chip"
+                        android:drawableTop="@drawable/play"
+                        android:drawablePadding="@dimen/space_xsmall"
+                        android:drawableTint="@color/ecobright_primary"
+                        android:gravity="center"
+                        android:padding="@dimen/space_small"
+                        android:text="@string/main_start_focus_action" />
+
+                    <TextView
+                        android:id="@+id/action_main_add_task"
+                        style="@style/EcoBright.Text.Chip"
+                        android:layout_width="0dp"
+                        android:layout_height="@dimen/setting_row_height"
+                        android:layout_marginStart="@dimen/space_small"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_chip"
+                        android:drawableTop="@drawable/task"
+                        android:drawablePadding="@dimen/space_xsmall"
+                        android:drawableTint="@color/ecobright_primary"
+                        android:gravity="center"
+                        android:padding="@dimen/space_small"
+                        android:text="@string/add_task" />
+
+                    <TextView
+                        android:id="@+id/action_main_view_analytics"
+                        style="@style/EcoBright.Text.Chip"
+                        android:layout_width="0dp"
+                        android:layout_height="@dimen/setting_row_height"
+                        android:layout_marginStart="@dimen/space_small"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_chip"
+                        android:drawableTop="@drawable/bar_chart"
+                        android:drawablePadding="@dimen/space_xsmall"
+                        android:drawableTint="@color/ecobright_primary"
+                        android:gravity="center"
+                        android:padding="@dimen/space_small"
+                        android:text="@string/main_view_analytics_action" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/card_main_achievement"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_medium"
+                android:layout_marginBottom="@dimen/space_medium"
+                android:background="@drawable/bg_auth_card"
+                android:orientation="vertical"
+                android:padding="@dimen/card_padding">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="@dimen/icon_container_small"
+                        android:layout_height="@dimen/icon_container_small"
+                        android:background="@drawable/bg_icon_container"
+                        android:contentDescription="@string/cd_achievement"
+                        android:padding="@dimen/space_small"
+                        android:src="@drawable/workspace_premium" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/space_medium"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            style="@style/EcoBright.Text.SectionLabel"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/achievements" />
+
+                        <TextView
+                            android:id="@+id/tv_main_achievement_summary"
+                            style="@style/EcoBright.Text.Caption"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/space_xsmall"
+                            android:text="@string/main_achievement_summary" />
+
+                    </LinearLayout>
+
+                    <ImageView
+                        android:layout_width="@dimen/action_icon_size"
+                        android:layout_height="@dimen/action_icon_size"
+                        android:contentDescription="@string/cd_open"
+                        android:src="@drawable/arrow_forward" />
+
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tv_main_focus_progress"
+                    style="@style/EcoBright.Text.Highlight"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_medium"
+                    android:text="@string/main_focus_progress_default" />
+
+                <ProgressBar
+                    android:id="@+id/progress_main_focus"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/space_small"
+                    android:layout_marginTop="@dimen/space_xsmall"
+                    android:max="100"
+                    android:progress="0"
+                    android:progressTint="@color/ecobright_primary"
+                    android:progressBackgroundTint="@color/background_card_soft" />
+
+                <TextView
+                    android:id="@+id/tv_main_task_progress"
+                    style="@style/EcoBright.Text.Highlight"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_medium"
+                    android:text="@string/main_task_progress_default" />
+
+                <ProgressBar
+                    android:id="@+id/progress_main_tasks"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/space_small"
+                    android:layout_marginTop="@dimen/space_xsmall"
+                    android:max="100"
+                    android:progress="0"
+                    android:progressTint="@color/ecobright_primary"
+                    android:progressBackgroundTint="@color/background_card_soft" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <include
+        layout="@layout/include_bottom_navigation"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/bottom_nav_height" />
+
+</LinearLayout>

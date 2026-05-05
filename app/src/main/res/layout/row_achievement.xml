@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/row_achievement_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_dashboard_row"
+    android:baselineAligned="false"
+    android:gravity="center_vertical"
+    android:minHeight="@dimen/dashboard_row_min_height"
+    android:orientation="horizontal"
+    android:paddingStart="@dimen/card_padding"
+    android:paddingTop="@dimen/space_small"
+    android:paddingEnd="@dimen/card_padding"
+    android:paddingBottom="@dimen/space_small">
+
+    <!-- ICON -->
+    <FrameLayout
+        android:id="@+id/achievement_icon_container"
+        android:layout_width="@dimen/dashboard_icon_container_size"
+        android:layout_height="@dimen/dashboard_icon_container_size"
+        android:background="@drawable/bg_icon_container">
+
+        <ImageView
+            android:id="@+id/img_achievement_icon"
+            android:layout_width="@dimen/icon_medium"
+            android:layout_height="@dimen/icon_medium"
+            android:layout_gravity="center"
+            android:contentDescription="@string/cd_achievement"
+            android:src="@drawable/workspace_premium" />
+
+    </FrameLayout>
+
+    <!-- TEXT CONTENT -->
+    <LinearLayout
+        android:id="@+id/achievement_text_container"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/space_small"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tv_achievement_title"
+            style="@style/EcoBright.Text.RowTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/achievement_title_placeholder" />
+
+        <TextView
+            android:id="@+id/tv_achievement_progress"
+            style="@style/EcoBright.Text.Meta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_xxsmall"
+            android:drawablePadding="@dimen/space_xxsmall"
+            android:gravity="center_vertical"
+            android:text="@string/achievement_progress_placeholder"
+            app:drawableStartCompat="@drawable/self_improvement" />
+
+        <ProgressBar
+            android:id="@+id/progress_achievement"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/space_small"
+            android:layout_marginTop="@dimen/space_xsmall"
+            android:max="1"
+            android:progress="0"
+            android:progressTint="@color/ecobright_primary"
+            android:progressBackgroundTint="@color/background_card_soft" />
+
+    </LinearLayout>
+
+    <!-- STATUS ICONS -->
+    <LinearLayout
+        android:id="@+id/achievement_status_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/img_achievement_completed"
+            android:layout_width="@dimen/status_icon_size"
+            android:layout_height="@dimen/status_icon_size"
+            android:contentDescription="@string/cd_completed"
+            android:src="@drawable/check_circle" />
+
+        <ImageView
+            android:id="@+id/img_achievement_growth"
+            android:layout_width="@dimen/status_icon_size"
+            android:layout_height="@dimen/status_icon_size"
+            android:layout_marginTop="@dimen/space_xsmall"
+            android:contentDescription="@string/cd_growth"
+            android:src="@drawable/trending_up" />
+
+    </LinearLayout>
+
+</LinearLayout>

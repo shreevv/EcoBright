@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/include_focus_score_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_auth_card"
+    android:orientation="vertical"
+    android:padding="@dimen/card_padding">
+
+    <TextView
+        android:id="@+id/tv_focus_score_title"
+        style="@style/EcoBright.Text.SubTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:drawableStart="@drawable/pie_chart"
+        android:drawablePadding="@dimen/space_small"
+        android:gravity="center_vertical"
+        android:text="@string/focus_score"
+        tools:ignore="UseCompatTextViewDrawableXml" />
+
+    <TextView
+        android:id="@+id/tv_focus_score_value"
+        style="@style/EcoBright.Text.Highlight"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_small"
+        android:text="@string/focus_score_value_placeholder" />
+
+    <LinearLayout
+        android:id="@+id/focus_env_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_small"
+        android:baselineAligned="false"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tv_light_metric"
+            style="@style/EcoBright.Text.Meta"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawableStart="@drawable/lightbulb"
+            android:drawablePadding="@dimen/space_xsmall"
+            android:gravity="center_vertical"
+            android:text="@string/light_status_placeholder"
+            tools:ignore="UseCompatTextViewDrawableXml" />
+
+        <TextView
+            android:id="@+id/tv_noise_metric"
+            style="@style/EcoBright.Text.Meta"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/space_small"
+            android:drawableStart="@drawable/mic_none"
+            android:drawablePadding="@dimen/space_xsmall"
+            android:gravity="center_vertical"
+            android:text="@string/noise_status_placeholder"
+            tools:ignore="UseCompatTextViewDrawableXml" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_focus_warning_text"
+        style="@style/EcoBright.Text.Meta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_small"
+        android:drawableStart="@drawable/warning"
+        android:drawablePadding="@dimen/space_xsmall"
+        android:gravity="center_vertical"
+        android:text="@string/focus_warning_placeholder"
+        tools:ignore="UseCompatTextViewDrawableXml" />
+
+</LinearLayout>

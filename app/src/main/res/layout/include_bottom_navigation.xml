@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/include_bottom_nav_root"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/bottom_nav_height"
+    android:background="@drawable/bg_bottom_nav"
+    android:baselineAligned="false"
+    android:elevation="8dp"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:paddingTop="6dp"
+    android:paddingStart="@dimen/space_small"
+    android:paddingEnd="@dimen/space_small"
+    android:paddingBottom="6dp">
+
+    <TextView
+        android:id="@+id/nav_home_item"
+        style="@style/EcoBright.BottomNavItem"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:drawableTop="@drawable/home"
+        android:drawablePadding="@dimen/space_xsmall"
+        android:drawableTint="@color/nav_item_selector"
+        android:gravity="center"
+        android:text="@string/nav_home"
+        android:textColor="@color/nav_item_selector" />
+
+    <TextView
+        android:id="@+id/nav_tasks_item"
+        style="@style/EcoBright.BottomNavItem"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:drawableTop="@drawable/task"
+        android:drawablePadding="@dimen/space_xsmall"
+        android:drawableTint="@color/nav_item_selector"
+        android:gravity="center"
+        android:text="@string/nav_tasks"
+        android:textColor="@color/nav_item_selector" />
+
+    <TextView
+        android:id="@+id/nav_focus_item"
+        style="@style/EcoBright.BottomNavItem"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:drawableTop="@drawable/timer"
+        android:drawablePadding="@dimen/space_xsmall"
+        android:drawableTint="@color/nav_item_selector"
+        android:gravity="center"
+        android:text="@string/nav_focus"
+        android:textColor="@color/nav_item_selector" />
+
+    <TextView
+        android:id="@+id/nav_analytics_item"
+        style="@style/EcoBright.BottomNavItem"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:drawableTop="@drawable/pie_chart"
+        android:drawablePadding="@dimen/space_xsmall"
+        android:drawableTint="@color/nav_item_selector"
+        android:gravity="center"
+        android:text="@string/nav_analytics"
+        android:textColor="@color/nav_item_selector" />
+
+    <TextView
+        android:id="@+id/nav_leaderboard_item"
+        style="@style/EcoBright.BottomNavItem"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:drawableTop="@drawable/leaderboard"
+        android:drawablePadding="@dimen/space_xsmall"
+        android:drawableTint="@color/nav_item_selector"
+        android:gravity="center"
+        android:text="@string/nav_leaderboard"
+        android:textColor="@color/nav_item_selector" />
+
+    <TextView
+        android:id="@+id/nav_map_item"
+        style="@style/EcoBright.BottomNavItem"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:drawableTop="@drawable/map"
+        android:drawablePadding="@dimen/space_xsmall"
+        android:drawableTint="@color/nav_item_selector"
+        android:gravity="center"
+        android:text="@string/nav_map"
+        android:textColor="@color/nav_item_selector" />
+
+    <TextView
+        android:id="@+id/nav_settings_item"
+        style="@style/EcoBright.BottomNavItem"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:drawableTop="@drawable/settings"
+        android:drawablePadding="@dimen/space_xsmall"
+        android:drawableTint="@color/nav_item_selector"
+        android:gravity="center"
+        android:text="@string/nav_settings"
+        android:textColor="@color/nav_item_selector" />
+
+</LinearLayout>

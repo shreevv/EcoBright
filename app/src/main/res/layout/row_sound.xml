@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/row_sound_root"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/sound_row_height"
+    android:background="@drawable/bg_dashboard_row"
+    android:baselineAligned="false"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="@dimen/card_padding"
+    android:paddingTop="@dimen/space_small"
+    android:paddingEnd="@dimen/card_padding"
+    android:paddingBottom="@dimen/space_small">
+
+    <FrameLayout
+        android:id="@+id/sound_icon_container"
+        android:layout_width="@dimen/sound_icon_container_size"
+        android:layout_height="@dimen/sound_icon_container_size"
+        android:background="@drawable/bg_icon_container">
+
+        <ImageView
+            android:id="@+id/img_sound_icon"
+            android:layout_width="@dimen/icon_medium"
+            android:layout_height="@dimen/icon_medium"
+            android:layout_gravity="center"
+            android:contentDescription="@string/cd_sound_icon"
+            android:src="@drawable/music_note" />
+
+    </FrameLayout>
+
+    <LinearLayout
+        android:id="@+id/sound_text_container"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/space_small"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tv_sound_name"
+            style="@style/EcoBright.Text.RowTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/sound_name_placeholder" />
+
+        <LinearLayout
+            android:id="@+id/sound_meta_row"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_xxsmall"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/img_sound_category"
+                android:layout_width="@dimen/meta_icon_size"
+                android:layout_height="@dimen/meta_icon_size"
+                android:contentDescription="@string/cd_sound_category"
+                android:src="@drawable/waves" />
+
+            <TextView
+                android:id="@+id/tv_sound_category"
+                style="@style/EcoBright.Text.Meta"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_xxsmall"
+                android:text="@string/sound_category_placeholder" />
+
+            <ImageView
+                android:id="@+id/img_sound_volume"
+                android:layout_width="@dimen/meta_icon_size"
+                android:layout_height="@dimen/meta_icon_size"
+                android:layout_marginStart="@dimen/space_small"
+                android:contentDescription="@string/cd_volume"
+                android:src="@drawable/volume_up" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/sound_action_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <ImageButton
+            android:id="@+id/btn_sound_play"
+            style="@style/EcoBright.Button.Icon"
+            android:contentDescription="@string/cd_play_sound"
+            android:src="@drawable/play" />
+
+        <ImageButton
+            android:id="@+id/btn_sound_pause"
+            style="@style/EcoBright.Button.Icon"
+            android:layout_marginStart="@dimen/space_xsmall"
+            android:contentDescription="@string/cd_pause_sound"
+            android:src="@drawable/pause" />
+
+    </LinearLayout>
+
+</LinearLayout>

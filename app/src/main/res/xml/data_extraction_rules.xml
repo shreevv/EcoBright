@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<data-extraction-rules>
+
+    <!-- Cloud Backup Rules -->
+    <cloud-backup>
+
+        <!-- Include -->
+        <include domain="file" path="." />
+        <include domain="database" path="." />
+        <include domain="sharedpref" path="." />
+
+        <!-- Exclude sensitive data -->
+        <exclude domain="cache" path="" />
+        <exclude domain="file" path="temp/" />
+        <exclude domain="file" path="logs/" />
+        <exclude domain="database" path="temp.db" />
+        <exclude domain="sharedpref" path="session.xml" />
+
+    </cloud-backup>
+
+    <!-- Device Transfer (like phone-to-phone) -->
+    <device-transfer>
+
+        <include domain="file" path="." />
+        <include domain="database" path="." />
+        <include domain="sharedpref" path="." />
+
+        <exclude domain="cache" path="." />
+        <exclude domain="file" path="temp/" />
+        <exclude domain="file" path="logs/" />
+
+    </device-transfer>
+
+</data-extraction-rules>

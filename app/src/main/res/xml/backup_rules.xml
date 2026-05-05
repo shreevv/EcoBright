@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<full-backup-content>
+
+    <!-- Include important app data -->
+    <include domain="file" path="." />
+    <include domain="database" path="." />
+    <include domain="sharedpref" path="." />
+
+    <!-- Exclude cache and temporary files -->
+    <exclude domain="cache" path="" />
+    <exclude domain="file" path="temp/" />
+    <exclude domain="file" path="logs/" />
+
+    <!-- Exclude sensitive runtime/session data -->
+    <exclude domain="database" path="temp.db" />
+    <exclude domain="sharedpref" path="session.xml" />
+
+</full-backup-content>

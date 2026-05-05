@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_home"
+        android:contentDescription="@string/cd_nav_home"
+        android:icon="@drawable/home"
+        android:title="@string/nav_home" />
+
+    <item
+        android:id="@+id/nav_focus"
+        android:contentDescription="@string/cd_nav_focus"
+        android:icon="@drawable/timer"
+        android:title="@string/nav_focus" />
+
+    <item
+        android:id="@+id/nav_tasks"
+        android:contentDescription="@string/cd_nav_tasks"
+        android:icon="@drawable/task"
+        android:title="@string/nav_tasks" />
+
+    <item
+        android:id="@+id/nav_sounds"
+        android:contentDescription="@string/cd_nav_sounds"
+        android:icon="@drawable/music_note"
+        android:title="@string/nav_sounds" />
+
+    <item
+        android:id="@+id/nav_settings"
+        android:contentDescription="@string/cd_nav_settings"
+        android:icon="@drawable/settings"
+        android:title="@string/nav_settings" />
+
+</menu>

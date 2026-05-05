@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/row_setting_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="@dimen/setting_row_height"
+    android:background="@drawable/bg_dashboard_row"
+    android:baselineAligned="false"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="@dimen/card_padding"
+    android:paddingTop="@dimen/space_small"
+    android:paddingEnd="@dimen/card_padding"
+    android:paddingBottom="@dimen/space_small">
+
+    <FrameLayout
+        android:id="@+id/setting_icon_container"
+        android:layout_width="@dimen/icon_container_small"
+        android:layout_height="@dimen/icon_container_small"
+        android:background="@drawable/bg_icon_container">
+
+        <ImageView
+            android:id="@+id/img_setting_icon"
+            android:layout_width="@dimen/icon_small"
+            android:layout_height="@dimen/icon_small"
+            android:layout_gravity="center"
+            android:contentDescription="@string/cd_setting"
+            android:src="@drawable/settings" />
+
+    </FrameLayout>
+
+    <LinearLayout
+        android:id="@+id/setting_text_container"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/space_small"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tv_setting_title"
+            style="@style/EcoBright.Text.RowTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/setting_title_placeholder" />
+
+        <TextView
+            android:id="@+id/tv_setting_subtitle"
+            style="@style/EcoBright.Text.RowSubtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_xxsmall"
+            android:text="@string/setting_subtitle_placeholder" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/setting_action_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:baselineAligned="false"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/img_setting_tune"
+            android:layout_width="@dimen/status_icon_size"
+            android:layout_height="@dimen/status_icon_size"
+            android:contentDescription="@string/cd_tune"
+            android:src="@drawable/tune" />
+
+        <ImageView
+            android:id="@+id/img_setting_open"
+            android:layout_width="@dimen/status_icon_size"
+            android:layout_height="@dimen/status_icon_size"
+            android:layout_marginStart="@dimen/space_xsmall"
+            android:contentDescription="@string/cd_open"
+            android:src="@drawable/arrow_forward" />
+
+    </LinearLayout>
+
+</LinearLayout>

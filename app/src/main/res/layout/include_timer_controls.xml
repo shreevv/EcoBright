@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/include_timer_controls_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_auth_card"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="@dimen/card_padding">
+
+    <TextView
+        android:id="@+id/tv_timer_mode_title"
+        style="@style/EcoBright.Text.SubTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:drawablePadding="@dimen/space_small"
+        android:gravity="center_vertical"
+        android:text="@string/timer_controls_title"
+        app:drawableStartCompat="@drawable/timer" />
+
+    <TextView
+        android:id="@+id/tv_timer_mode_subtitle"
+        style="@style/EcoBright.Text.Caption"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_xxsmall"
+        android:text="@string/timer_controls_subtitle" />
+
+    <TextView
+        android:id="@+id/tv_timer_value"
+        style="@style/EcoBright.Text.Timer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_medium"
+        android:text="@string/timer_default" />
+
+    <LinearLayout
+        android:id="@+id/timer_controls_row"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_medium"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <ImageButton
+            android:id="@+id/btn_timer_play"
+            style="@style/EcoBright.Button.IconLarge"
+            android:layout_width="@dimen/touch_target_size"
+            android:layout_height="@dimen/touch_target_size"
+            android:contentDescription="@string/cd_start_timer"
+            android:padding="@dimen/icon_button_padding"
+            android:src="@drawable/play" />
+
+        <ImageButton
+            android:id="@+id/btn_timer_pause"
+            style="@style/EcoBright.Button.IconLarge"
+            android:layout_width="@dimen/touch_target_size"
+            android:layout_height="@dimen/touch_target_size"
+            android:layout_marginStart="@dimen/space_medium"
+            android:contentDescription="@string/cd_pause_timer"
+            android:padding="@dimen/icon_button_padding"
+            android:src="@drawable/pause" />
+
+        <ImageButton
+            android:id="@+id/btn_timer_stop"
+            style="@style/EcoBright.Button.IconLarge"
+            android:layout_width="@dimen/touch_target_size"
+            android:layout_height="@dimen/touch_target_size"
+            android:layout_marginStart="@dimen/space_medium"
+            android:contentDescription="@string/cd_stop_timer"
+            android:padding="@dimen/icon_button_padding"
+            android:src="@drawable/stop" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/timer_support_controls"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_medium"
+        android:baselineAligned="false"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tv_timer_audio_label"
+            style="@style/EcoBright.Text.Meta"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:drawablePadding="@dimen/space_xsmall"
+            android:gravity="center"
+            android:text="@string/audio_masking"
+            app:drawableStartCompat="@drawable/volume_up" />
+
+        <TextView
+            android:id="@+id/tv_timer_mute_label"
+            style="@style/EcoBright.Text.Meta"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/space_small"
+            android:layout_weight="1"
+            android:drawablePadding="@dimen/space_xsmall"
+            android:gravity="center"
+            android:text="@string/zen_mode"
+            app:drawableStartCompat="@drawable/notifications_off" />
+
+        <TextView
+            android:id="@+id/tv_timer_vibration_label"
+            style="@style/EcoBright.Text.Meta"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/space_small"
+            android:layout_weight="1"
+            android:drawablePadding="@dimen/space_xsmall"
+            android:gravity="center"
+            android:text="@string/break_alerts"
+            app:drawableStartCompat="@drawable/vibration" />
+
+    </LinearLayout>
+
+</LinearLayout>

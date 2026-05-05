@@ -1,0 +1,432 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_focus_night"
+    android:orientation="vertical"
+    tools:context=".AnalyticsActivity">
+
+    <ScrollView
+        android:id="@+id/analytics_scroll_root"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+    <LinearLayout
+        android:id="@+id/analytics_root"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/screen_padding">
+
+        <!-- Header -->
+        <LinearLayout
+            android:id="@+id/analytics_header"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_auth_card"
+            android:baselineAligned="false"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="@dimen/card_padding">
+
+            <ImageView
+                android:id="@+id/img_analytics_header"
+                android:layout_width="@dimen/dashboard_icon_container_size"
+                android:layout_height="@dimen/dashboard_icon_container_size"
+                android:background="@drawable/bg_icon_container"
+                android:contentDescription="@string/cd_analytics"
+                android:padding="@dimen/space_medium"
+                android:src="@drawable/bar_chart" />
+
+            <LinearLayout
+                android:id="@+id/analytics_header_text_container"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_small"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tv_analytics_title"
+                    style="@style/EcoBright.Text.Title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/analytics_title" />
+
+                <TextView
+                    android:id="@+id/tv_analytics_subtitle"
+                    style="@style/EcoBright.Text.Caption"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/analytics_subtitle" />
+
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/img_analytics_visibility"
+                android:layout_width="@dimen/action_icon_size"
+                android:layout_height="@dimen/action_icon_size"
+                android:contentDescription="@string/cd_view_analytics"
+                android:src="@drawable/trending_up" />
+
+        </LinearLayout>
+
+        <!-- Summary Cards -->
+        <LinearLayout
+            android:id="@+id/analytics_summary_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_medium"
+            android:baselineAligned="false"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:id="@+id/card_total_focus"
+                style="@style/EcoBright.AnalyticsCard"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <ImageView
+                    android:id="@+id/img_total_focus"
+                    android:layout_width="@dimen/icon_medium"
+                    android:layout_height="@dimen/icon_medium"
+                    android:contentDescription="@string/cd_focus_timer"
+                    android:src="@drawable/timer" />
+
+                <TextView
+                    android:id="@+id/tv_total_focus_value"
+                    style="@style/EcoBright.Text.Metric"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_xsmall"
+                    android:text="@string/sample_total_focus" />
+
+                <TextView
+                    android:id="@+id/tv_total_focus_label"
+                    style="@style/EcoBright.Text.Caption"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/total_focus" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/card_focus_growth"
+                style="@style/EcoBright.AnalyticsCard"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_small"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <ImageView
+                    android:id="@+id/img_focus_growth"
+                    android:layout_width="@dimen/icon_medium"
+                    android:layout_height="@dimen/icon_medium"
+                    android:contentDescription="@string/cd_growth"
+                    android:src="@drawable/trending_up" />
+
+                <TextView
+                    android:id="@+id/tv_focus_growth_value"
+                    style="@style/EcoBright.Text.Metric"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_xsmall"
+                    android:text="@string/sample_growth_value" />
+
+                <TextView
+                    android:id="@+id/tv_focus_growth_label"
+                    style="@style/EcoBright.Text.Caption"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/today_focus" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/analytics_focus_score_card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_medium"
+            android:background="@drawable/bg_auth_card"
+            android:orientation="vertical"
+            android:padding="@dimen/card_padding">
+
+            <TextView
+                style="@style/EcoBright.Text.SubTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:drawableStart="@drawable/trending_up"
+                android:drawablePadding="@dimen/space_small"
+                android:gravity="center_vertical"
+                android:text="@string/analytics_focus_score_title"
+                tools:ignore="UseCompatTextViewDrawableXml" />
+
+            <TextView
+                android:id="@+id/tv_average_focus_score_value"
+                style="@style/EcoBright.Text.RowTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_small"
+                android:drawableStart="@drawable/trending_up"
+                android:drawablePadding="@dimen/space_small"
+                android:gravity="center_vertical"
+                android:text="@string/analytics_average_focus_score_dummy"
+                android:textColor="@color/ecobright_primary"
+                tools:ignore="UseCompatTextViewDrawableXml" />
+
+            <TextView
+                android:id="@+id/tv_today_focus_score_value"
+                style="@style/EcoBright.Text.RowTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_small"
+                android:drawableStart="@drawable/calendar_today"
+                android:drawablePadding="@dimen/space_small"
+                android:gravity="center_vertical"
+                android:text="@string/analytics_today_focus_score_dummy"
+                android:textColor="@color/ecobright_primary"
+                tools:ignore="UseCompatTextViewDrawableXml" />
+
+            <TextView
+                android:id="@+id/tv_weekly_focus_score_value"
+                style="@style/EcoBright.Text.RowTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_small"
+                android:drawableStart="@drawable/bar_chart"
+                android:drawablePadding="@dimen/space_small"
+                android:gravity="center_vertical"
+                android:text="@string/analytics_weekly_focus_score_dummy"
+                android:textColor="@color/ecobright_primary"
+                tools:ignore="UseCompatTextViewDrawableXml" />
+
+        </LinearLayout>
+
+        <!-- Environment Quality Card -->
+        <LinearLayout
+            android:id="@+id/environment_quality_card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_medium"
+            android:background="@drawable/bg_auth_card"
+            android:orientation="vertical"
+            android:padding="@dimen/card_padding">
+
+            <LinearLayout
+                android:id="@+id/environment_quality_header"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:baselineAligned="false"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:id="@+id/img_environment_quality"
+                    android:layout_width="@dimen/icon_medium"
+                    android:layout_height="@dimen/icon_medium"
+                    android:contentDescription="@string/cd_environment_stability"
+                    android:src="@drawable/lightbulb" />
+
+                <TextView
+                    android:id="@+id/tv_environment_quality_title"
+                    style="@style/EcoBright.Text.SubTitle"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/space_small"
+                    android:layout_weight="1"
+                    android:text="@string/environment_stability" />
+
+                <ImageView
+                    android:id="@+id/img_environment_chart"
+                    android:layout_width="@dimen/icon_small"
+                    android:layout_height="@dimen/icon_small"
+                    android:contentDescription="@string/cd_chart"
+                    android:src="@drawable/bar_chart" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/environment_metric_row"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_medium"
+                android:baselineAligned="false"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:id="@+id/lux_metric_box"
+                    style="@style/EcoBright.MetricBox"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1">
+
+                    <ImageView
+                        android:id="@+id/img_lux_metric"
+                        android:layout_width="@dimen/status_icon_size"
+                        android:layout_height="@dimen/status_icon_size"
+                        android:contentDescription="@string/cd_light_monitoring"
+                        android:src="@drawable/lightbulb" />
+
+                    <TextView
+                        android:id="@+id/tv_lux_value"
+                        style="@style/EcoBright.Text.MiniMetric"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_xsmall"
+                        android:text="@string/sample_lux_value" />
+
+                    <TextView
+                        android:id="@+id/tv_lux_label"
+                        style="@style/EcoBright.Text.Caption"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/avg_lux" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/noise_metric_box"
+                    style="@style/EcoBright.MetricBox"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/space_small"
+                    android:layout_weight="1">
+
+                    <ImageView
+                        android:id="@+id/img_noise_metric"
+                        android:layout_width="@dimen/status_icon_size"
+                        android:layout_height="@dimen/status_icon_size"
+                        android:contentDescription="@string/cd_noise_monitoring"
+                        android:src="@drawable/mic_none" />
+
+                    <TextView
+                        android:id="@+id/tv_noise_value"
+                        style="@style/EcoBright.Text.MiniMetric"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_xsmall"
+                        android:text="@string/sample_noise_value" />
+
+                    <TextView
+                        android:id="@+id/tv_noise_label"
+                        style="@style/EcoBright.Text.Caption"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/avg_noise" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/analytics_completion_card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_medium"
+            android:background="@drawable/bg_auth_card"
+            android:orientation="vertical"
+            android:padding="@dimen/card_padding">
+
+            <TextView
+                style="@style/EcoBright.Text.SubTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:drawableStart="@drawable/workspace_premium"
+                android:drawablePadding="@dimen/space_small"
+                android:gravity="center_vertical"
+                android:text="@string/analytics_insights"
+                tools:ignore="UseCompatTextViewDrawableXml" />
+
+            <TextView
+                android:id="@+id/tv_best_day_value"
+                style="@style/EcoBright.Text.RowTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_small"
+                android:drawableStart="@drawable/calendar_today"
+                android:drawablePadding="@dimen/space_small"
+                android:gravity="center_vertical"
+                android:text="@string/analytics_no_best_day"
+                tools:ignore="UseCompatTextViewDrawableXml" />
+
+            <TextView
+                android:id="@+id/tv_completed_tasks_value"
+                style="@style/EcoBright.Text.RowTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_small"
+                android:drawableStart="@drawable/check_circle"
+                android:drawablePadding="@dimen/space_small"
+                android:gravity="center_vertical"
+                android:text="@string/analytics_tasks_completed_default"
+                tools:ignore="UseCompatTextViewDrawableXml" />
+
+            <TextView
+                android:id="@+id/tv_average_session_value"
+                style="@style/EcoBright.Text.RowTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_small"
+                android:drawableStart="@drawable/timer"
+                android:drawablePadding="@dimen/space_small"
+                android:gravity="center_vertical"
+                android:text="@string/sample_total_focus"
+                tools:ignore="UseCompatTextViewDrawableXml" />
+
+        </LinearLayout>
+
+        <!-- Weekly Focus Pattern Card -->
+        <LinearLayout
+            android:id="@+id/weekly_focus_card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_medium"
+            android:background="@drawable/bg_auth_card"
+            android:orientation="vertical"
+            android:padding="@dimen/card_padding">
+
+            <TextView
+                android:id="@+id/tv_weekly_focus_title"
+                style="@style/EcoBright.Text.SubTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:drawableStart="@drawable/bar_chart"
+                android:drawablePadding="@dimen/space_small"
+                android:gravity="center_vertical"
+                android:text="@string/weekly_focus_pattern"
+                tools:ignore="UseCompatTextViewDrawableXml" />
+
+            <ListView
+                android:id="@+id/list_analytics"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_small"
+                android:divider="@android:color/transparent"
+                android:dividerHeight="@dimen/list_divider_height"
+                android:listSelector="@android:color/transparent"
+                android:nestedScrollingEnabled="false"
+                tools:ignore="NestedScrolling" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    </ScrollView>
+
+    <include
+        layout="@layout/include_bottom_navigation" />
+
+</LinearLayout>

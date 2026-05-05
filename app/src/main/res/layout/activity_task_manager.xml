@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/task_manager_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_focus_night"
+    android:orientation="vertical"
+    tools:context=".TaskManagerActivity">
+
+    <LinearLayout
+        android:id="@+id/task_manager_content"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:padding="@dimen/screen_padding">
+
+        <LinearLayout
+            android:id="@+id/task_manager_header"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_auth_card"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="@dimen/card_padding">
+
+            <ImageView
+                android:layout_width="@dimen/dashboard_icon_container_size"
+                android:layout_height="@dimen/dashboard_icon_container_size"
+                android:background="@drawable/bg_icon_container"
+                android:contentDescription="@string/cd_task_manager"
+                android:padding="@dimen/space_medium"
+                android:src="@drawable/task" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_medium"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/EcoBright.Text.Title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/task_manager" />
+
+                <TextView
+                    style="@style/EcoBright.Text.Caption"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_xsmall"
+                    android:text="@string/task_manager_subtitle" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/add_task_input_container"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/auth_input_height"
+            android:layout_marginTop="@dimen/space_medium"
+            android:background="@drawable/bg_input_field"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="@dimen/input_horizontal_padding"
+            android:paddingEnd="@dimen/input_horizontal_padding">
+
+            <ImageView
+                android:id="@+id/img_add_task"
+                android:layout_width="@dimen/icon_small"
+                android:layout_height="@dimen/icon_small"
+                android:contentDescription="@string/hint_add_task"
+                android:src="@drawable/task" />
+
+            <EditText
+                android:id="@+id/et_quick_add_task"
+                style="@style/EcoBright.EditText.Auth"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="@dimen/space_small"
+                android:layout_weight="1"
+                android:autofillHints=""
+                android:background="@android:color/transparent"
+                android:hint="@string/hint_add_task"
+                android:inputType="textCapSentences"
+                android:singleLine="true"
+                tools:ignore="DuplicateSpeakableTextCheck" />
+
+        </LinearLayout>
+
+        <ListView
+            android:id="@+id/list_tasks"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="@dimen/space_medium"
+            android:layout_weight="1"
+            android:clipToPadding="false"
+            android:contentDescription="@string/task_manager"
+            android:divider="@android:color/transparent"
+            android:dividerHeight="@dimen/list_divider_height"
+            android:listSelector="@android:color/transparent"
+            android:paddingBottom="@dimen/space_small"
+            tools:ignore="NestedScrolling" />
+
+    </LinearLayout>
+
+    <include
+        layout="@layout/include_bottom_navigation" />
+
+</LinearLayout>

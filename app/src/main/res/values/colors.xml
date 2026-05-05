@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Core Brand Colors -->
+    <color name="ecobright_primary">#2DD4BF</color>
+    <color name="ecobright_primary_dark">#0F766E</color>
+    <color name="ecobright_primary_light">#99F6E4</color>
+
+    <color name="ecobright_accent">#A78BFA</color>
+    <color name="ecobright_accent_dark">#6D28D9</color>
+    <color name="ecobright_accent_light">#DDD6FE</color>
+
+    <!-- Background Colors -->
+    <color name="background_dark">#08111F</color>
+    <color name="background_dark_secondary">#0F172A</color>
+    <color name="background_card">#CC111827</color>
+    <color name="background_card_solid">#111827</color>
+    <color name="background_card_soft">#1F2937</color>
+    <color name="background_input">#D91F2937</color>
+    <color name="background_bottom_nav">#E60B1220</color>
+    <color name="background_status_strip">#332DD4BF</color>
+    <color name="background_icon_container">#263B82F6</color>
+    <color name="background_row">#CC111827</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#F9FAFB</color>
+    <color name="text_secondary">#D1D5DB</color>
+    <color name="text_caption">#9CA3AF</color>
+    <color name="text_muted">#6B7280</color>
+    <color name="text_inverse">#0F172A</color>
+    <color name="text_link">#5EEAD4</color>
+
+    <!-- Input Colors -->
+    <color name="input_text">#F9FAFB</color>
+    <color name="input_hint">#9CA3AF</color>
+    <color name="input_stroke">#334155</color>
+    <color name="input_stroke_focused">#2DD4BF</color>
+
+    <!-- Button Colors -->
+    <color name="button_primary_background">#2DD4BF</color>
+    <color name="button_primary_text">#08111F</color>
+    <color name="button_icon_background">#263B82F6</color>
+    <color name="button_icon_background_pressed">#334155</color>
+
+    <!-- Status Colors -->
+    <color name="status_success">#22C55E</color>
+    <color name="status_warning">#F59E0B</color>
+    <color name="status_error">#EF4444</color>
+    <color name="status_info">#3B82F6</color>
+
+    <!-- Sensor Colors -->
+    <color name="light_good">#FACC15</color>
+    <color name="light_low">#60A5FA</color>
+    <color name="noise_good">#22C55E</color>
+    <color name="noise_high">#EF4444</color>
+
+    <!-- Divider and Borders -->
+    <color name="divider_soft">#2632414F</color>
+    <color name="border_soft">#334155</color>
+    <color name="border_highlight">#2DD4BF</color>
+
+    <!-- Transparent Helpers -->
+    <color name="transparent">#00000000</color>
+    <color name="overlay_dark">#99000000</color>
+    <color name="overlay_soft">#66000000</color>
+
+    <!-- Default Android Theme Colors -->
+    <color name="colorPrimary">#2DD4BF</color>
+    <color name="colorPrimaryDark">#0F766E</color>
+    <color name="colorAccent">#A78BFA</color>
+    <color name="color_primary">#4CAF50</color>
+    <color name="list_divider">#33FFFFFF</color>
+
+    <!-- ========================= -->
+    <!-- CORE THEME COLORS -->
+    <!-- ========================= -->
+
+    <color name="window_background">#0C0E10</color>
+    <color name="primary_accent">#10B981</color>
+    <color name="primary_dark">#064E3B</color>
+
+    <!-- ========================= -->
+    <!-- TEXT COLORS -->
+    <!-- ========================= -->
+
+<!--    <color name="text_primary">#F3F4F6</color>-->
+<!--    <color name="text_secondary">#9CA3AF</color>-->
+    <color name="white">#FFFFFF</color>
+
+    <!-- ========================= -->
+    <!-- CARD / UI COLORS -->
+    <!-- ========================= -->
+
+    <color name="card_background_dark">#16191D</color>
+    <color name="card_background_glass">#CC1C1F26</color>
+    <color name="card_stroke_color">#2A2F36</color>
+
+    <!-- ========================= -->
+    <!-- BUTTON / INPUT -->
+    <!-- ========================= -->
+
+    <color name="button_background_dark">#1F2933</color>
+    <color name="input_background">#121417</color>
+
+    <!-- ========================= -->
+    <!-- STATES -->
+    <!-- ========================= -->
+
+    <color name="success">#22C55E</color>
+    <color name="warning">#F59E0B</color>
+    <color name="error">#EF4444</color>
+
+</resources>

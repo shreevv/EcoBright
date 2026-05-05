@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_focus_night"
+    android:orientation="vertical"
+    tools:context=".SettingsActivity">
+
+    <ScrollView
+        android:id="@+id/settings_scroll_root"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:id="@+id/settings_root"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/screen_padding">
+
+            <LinearLayout
+                android:id="@+id/settings_header"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_auth_card"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="@dimen/card_padding">
+
+                <ImageView
+                    android:layout_width="@dimen/dashboard_icon_container_size"
+                    android:layout_height="@dimen/dashboard_icon_container_size"
+                    android:background="@drawable/bg_icon_container"
+                    android:contentDescription="@string/cd_settings"
+                    android:padding="@dimen/space_medium"
+                    android:src="@drawable/settings" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/space_medium"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/EcoBright.Text.Title"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/settings_title" />
+
+                    <TextView
+                        style="@style/EcoBright.Text.Caption"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_xsmall"
+                        android:text="@string/settings_subtitle" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/settings_focus_card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_medium"
+                android:background="@drawable/bg_auth_card"
+                android:orientation="vertical"
+                android:padding="@dimen/space_large">
+
+                <TextView
+                    style="@style/EcoBright.Text.SectionLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:drawableStart="@drawable/timer"
+                    android:drawablePadding="@dimen/space_small"
+                    android:gravity="center_vertical"
+                    android:text="@string/settings_focus_section"
+                    tools:ignore="UseCompatTextViewDrawableXml" />
+
+                <TextView
+                    android:id="@+id/setting_notifications"
+                    style="@style/EcoBright.Text.SubTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_medium"
+                    android:drawableStart="@drawable/notifications_none"
+                    android:drawableEnd="@drawable/notifications_off"
+                    android:drawablePadding="@dimen/space_small"
+                    android:gravity="center_vertical"
+                    android:text="@string/notifications"
+                    tools:ignore="UseCompatTextViewDrawableXml" />
+
+                <LinearLayout
+                    android:id="@+id/setting_zen_mode_enabled"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_medium"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        style="@style/EcoBright.Text.SubTitle"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:drawableStart="@drawable/self_improvement"
+                        android:drawablePadding="@dimen/space_small"
+                        android:gravity="center_vertical"
+                        android:text="@string/settings_zen_mode_enabled"
+                        tools:ignore="UseCompatTextViewDrawableXml" />
+
+                    <Switch
+                        android:id="@+id/switch_zen_mode"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:contentDescription="@string/settings_zen_mode_enabled" />
+
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btn_grant_dnd_permission"
+                    style="@style/EcoBright.Button.Primary"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/auth_button_height"
+                    android:layout_marginTop="@dimen/space_medium"
+                    android:text="@string/settings_grant_dnd_permission" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/settings_environment_card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_medium"
+                android:background="@drawable/bg_auth_card"
+                android:orientation="vertical"
+                android:padding="@dimen/card_padding">
+
+                <TextView
+                    style="@style/EcoBright.Text.SectionLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:drawableStart="@drawable/lightbulb"
+                    android:drawablePadding="@dimen/space_small"
+                    android:gravity="center_vertical"
+                    android:text="@string/settings_environment_section"
+                    tools:ignore="UseCompatTextViewDrawableXml" />
+
+                <TextView
+                    android:id="@+id/setting_light_low_threshold"
+                    style="@style/EcoBright.Text.SubTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_large"
+                    android:drawableStart="@drawable/lightbulb"
+                    android:drawableEnd="@drawable/tune"
+                    android:drawablePadding="@dimen/space_small"
+                    android:gravity="center_vertical"
+                    android:text="@string/light_threshold"
+                    tools:ignore="UseCompatTextViewDrawableXml" />
+
+                <TextView
+                    android:id="@+id/setting_light_high_threshold"
+                    style="@style/EcoBright.Text.SubTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_large"
+                    android:drawableStart="@drawable/lightbulb"
+                    android:drawableEnd="@drawable/tune"
+                    android:drawablePadding="@dimen/space_small"
+                    android:gravity="center_vertical"
+                    android:text="@string/light_threshold"
+                    tools:ignore="UseCompatTextViewDrawableXml" />
+
+                <TextView
+                    android:id="@+id/setting_noise_threshold"
+                    style="@style/EcoBright.Text.SubTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_large"
+                    android:drawableStart="@drawable/mic_none"
+                    android:drawableEnd="@drawable/tune"
+                    android:drawablePadding="@dimen/space_small"
+                    android:gravity="center_vertical"
+                    android:text="@string/noise_threshold"
+                    tools:ignore="UseCompatTextViewDrawableXml" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/settings_sound_card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_medium"
+                android:background="@drawable/bg_auth_card"
+                android:orientation="vertical"
+                android:padding="@dimen/card_padding">
+
+                <TextView
+                    style="@style/EcoBright.Text.SectionLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:drawableStart="@drawable/music_note"
+                    android:drawablePadding="@dimen/space_small"
+                    android:gravity="center_vertical"
+                    android:text="@string/settings_sound_section"
+                    tools:ignore="UseCompatTextViewDrawableXml" />
+
+                <TextView
+                    android:id="@+id/setting_visibility"
+                    style="@style/EcoBright.Text.SubTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_medium"
+                    android:drawableStart="@drawable/music_note"
+                    android:drawableEnd="@drawable/arrow_forward"
+                    android:drawablePadding="@dimen/space_small"
+                    android:gravity="center_vertical"
+                    android:text="@string/visibility"
+                    tools:ignore="UseCompatTextViewDrawableXml" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/settings_study_zone_card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_medium"
+                android:background="@drawable/bg_auth_card"
+                android:orientation="vertical"
+                android:padding="@dimen/card_padding">
+
+                <TextView
+                    style="@style/EcoBright.Text.SectionLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:drawableStart="@drawable/map"
+                    android:drawablePadding="@dimen/space_small"
+                    android:gravity="center_vertical"
+                    android:text="@string/settings_study_zone_section"
+                    tools:ignore="UseCompatTextViewDrawableXml" />
+
+                <TextView
+                    android:id="@+id/setting_study_zone_radius"
+                    style="@style/EcoBright.Text.SubTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_medium"
+                    android:drawableStart="@drawable/map"
+                    android:drawableEnd="@drawable/tune"
+                    android:drawablePadding="@dimen/space_small"
+                    android:gravity="center_vertical"
+                    android:text="@string/map_title"
+                    tools:ignore="UseCompatTextViewDrawableXml" />
+
+                <TextView
+                    android:id="@+id/setting_demo_study_zone"
+                    style="@style/EcoBright.Text.SubTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_medium"
+                    android:drawableStart="@drawable/location_on"
+                    android:drawableEnd="@drawable/tune"
+                    android:drawablePadding="@dimen/space_small"
+                    android:gravity="center_vertical"
+                    android:text="@string/settings_demo_study_zone"
+                    tools:ignore="UseCompatTextViewDrawableXml" />
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/settings_sync_card"
+                style="@style/EcoBright.Text.SubTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_medium"
+                android:background="@drawable/bg_auth_card"
+                android:drawableStart="@drawable/sync"
+                android:drawableEnd="@drawable/save"
+                android:drawablePadding="@dimen/space_small"
+                android:gravity="center_vertical"
+                android:padding="@dimen/card_padding"
+                android:text="@string/settings_account_section"
+                tools:ignore="UseCompatTextViewDrawableXml" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <include layout="@layout/include_bottom_navigation" />
+
+</LinearLayout>

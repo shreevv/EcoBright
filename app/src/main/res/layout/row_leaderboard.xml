@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/row_leaderboard_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_auth_card"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="@dimen/space_medium">
+
+    <TextView
+        android:id="@+id/tv_rank"
+        style="@style/EcoBright.Text.RowTitle"
+        android:layout_width="48dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="@string/leaderboard_rank_placeholder"
+        android:textColor="@color/ecobright_primary" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/space_medium"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tv_name"
+            style="@style/EcoBright.Text.RowTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/leaderboard_default_user" />
+
+        <TextView
+            android:id="@+id/tv_score"
+            style="@style/EcoBright.Text.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_xsmall"
+            android:text="@string/leaderboard_score_zero"
+            android:textColor="@color/ecobright_primary" />
+
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/img_rank_icon"
+        android:layout_width="@dimen/icon_medium"
+        android:layout_height="@dimen/icon_medium"
+        android:contentDescription="@string/cd_leaderboard_rank_icon"
+        android:src="@drawable/person" />
+
+</LinearLayout>

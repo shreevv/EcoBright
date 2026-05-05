@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/include_environment_card_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_auth_card"
+    android:orientation="vertical"
+    android:padding="@dimen/card_padding">
+
+    <LinearLayout
+        android:id="@+id/environment_card_header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:baselineAligned="false"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <FrameLayout
+            android:id="@+id/environment_icon_container"
+            android:layout_width="@dimen/icon_container_small"
+            android:layout_height="@dimen/icon_container_small"
+            android:background="@drawable/bg_icon_container">
+
+            <ImageView
+                android:id="@+id/img_environment_header"
+                android:layout_width="@dimen/icon_small"
+                android:layout_height="@dimen/icon_small"
+                android:layout_gravity="center"
+                android:contentDescription="@string/cd_environment_status"
+                android:src="@drawable/radar" />
+
+        </FrameLayout>
+
+        <LinearLayout
+            android:id="@+id/environment_title_container"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/space_small"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_environment_title"
+                style="@style/EcoBright.Text.SubTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/environment_status_title" />
+
+            <TextView
+                android:id="@+id/tv_environment_subtitle"
+                style="@style/EcoBright.Text.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_xxsmall"
+                android:text="@string/environment_status_subtitle" />
+
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/img_environment_warning"
+            android:layout_width="@dimen/status_icon_size"
+            android:layout_height="@dimen/status_icon_size"
+            android:contentDescription="@string/cd_warning"
+            android:src="@drawable/warning" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/environment_metrics_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_medium"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:id="@+id/lumineye_metric_card"
+            style="@style/EcoBright.EnvironmentMetricCard"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:minHeight="@dimen/analytics_list_height"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/img_lumineye_metric"
+                android:layout_width="@dimen/icon_medium"
+                android:layout_height="@dimen/icon_medium"
+                android:contentDescription="@string/cd_light_monitoring"
+                android:src="@drawable/lightbulb" />
+
+            <TextView
+                android:id="@+id/tv_lumineye_label"
+                style="@style/EcoBright.Text.MiniLabel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_xsmall"
+                android:text="@string/lumineye" />
+
+            <TextView
+                android:id="@+id/tv_lumineye_value"
+                style="@style/EcoBright.Text.MiniMetric"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/lumineye_value_placeholder" />
+
+            <TextView
+                android:id="@+id/tv_lumineye_status"
+                style="@style/EcoBright.Text.Meta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_xxsmall"
+                android:drawableStart="@drawable/check_circle"
+                android:drawablePadding="@dimen/space_xxsmall"
+                android:gravity="center_vertical"
+                android:text="@string/lumineye_status_placeholder"
+                tools:ignore="UseCompatTextViewDrawableXml" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/aura_metric_card"
+            style="@style/EcoBright.EnvironmentMetricCard"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/space_small"
+            android:layout_weight="1"
+            android:minHeight="@dimen/analytics_list_height"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/img_aura_metric"
+                android:layout_width="@dimen/icon_medium"
+                android:layout_height="@dimen/icon_medium"
+                android:contentDescription="@string/cd_noise_monitoring"
+                android:src="@drawable/mic_none" />
+
+            <TextView
+                android:id="@+id/tv_aura_label"
+                style="@style/EcoBright.Text.MiniLabel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_xsmall"
+                android:text="@string/aura" />
+
+            <TextView
+                android:id="@+id/tv_aura_value"
+                style="@style/EcoBright.Text.MiniMetric"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/aura_value_placeholder" />
+
+            <TextView
+                android:id="@+id/tv_aura_status"
+                style="@style/EcoBright.Text.Meta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_xxsmall"
+                android:drawableStart="@drawable/warning"
+                android:drawablePadding="@dimen/space_xxsmall"
+                android:gravity="center_vertical"
+                android:text="@string/aura_status_placeholder"
+                tools:ignore="UseCompatTextViewDrawableXml" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_environment_tip"
+        style="@style/EcoBright.Text.Meta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_medium"
+        android:background="@drawable/bg_auth_status_strip"
+        android:drawableStart="@drawable/volume_up"
+        android:drawableEnd="@drawable/notifications_off"
+        android:drawablePadding="@dimen/space_xsmall"
+        android:gravity="center_vertical"
+        android:paddingStart="@dimen/status_strip_padding"
+        android:paddingTop="@dimen/space_small"
+        android:paddingEnd="@dimen/status_strip_padding"
+        android:paddingBottom="@dimen/space_small"
+        android:text="@string/environment_tip_placeholder"
+        tools:ignore="UseCompatTextViewDrawableXml" />
+
+</LinearLayout>

@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ========================= -->
+    <!-- BASE ECObright STYLES -->
+    <!-- ========================= -->
+
+    <style name="EcoBright">
+        <!-- Base app style -->
+    </style>
+
+    <style name="EcoBright.Text">
+    </style>
+
+    <style name="EcoBright.Button">
+    </style>
+
+    <style name="EcoBright.EditText">
+    </style>
+
+    <!-- Basic Text Styles -->
+    <style name="TextHeading">
+        <item name="android:textSize">@dimen/text_heading</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextTitle">
+        <item name="android:textSize">@dimen/text_title</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="TextBody">
+        <item name="android:textSize">@dimen/text_medium</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+    <style name="TextCaption">
+        <item name="android:textSize">@dimen/text_small</item>
+        <item name="android:textColor">@color/text_caption</item>
+    </style>
+
+    <!-- Basic Card / Button / Input -->
+    <style name="CardStyle">
+        <item name="android:background">@drawable/bg_card</item>
+        <item name="android:padding">@dimen/card_padding</item>
+    </style>
+
+    <style name="PrimaryButton">
+        <item name="android:layout_height">@dimen/button_height</item>
+        <item name="android:background">@drawable/bg_button_primary</item>
+        <item name="android:textColor">@color/button_primary_text</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="InputFieldStyle">
+        <item name="android:layout_height">@dimen/input_height</item>
+        <item name="android:background">@drawable/bg_input_field</item>
+        <item name="android:textColor">@color/input_text</item>
+        <item name="android:textColorHint">@color/input_hint</item>
+        <item name="android:paddingLeft">@dimen/input_padding_horizontal</item>
+        <item name="android:paddingRight">@dimen/input_padding_horizontal</item>
+    </style>
+
+    <style name="IconContainerStyle">
+        <item name="android:background">@drawable/bg_icon_container</item>
+        <item name="android:padding">@dimen/space_m</item>
+    </style>
+
+    <!-- EcoBright Text Styles -->
+    <style name="EcoBright.Text.Title">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="EcoBright.Text.Caption">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_caption</item>
+    </style>
+
+    <style name="EcoBright.Text.Meta">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/text_caption</item>
+    </style>
+
+    <style name="EcoBright.Text.RowTitle">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="EcoBright.Text.RowSubtitle">
+        <item name="android:textSize">@dimen/text_small</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+    <style name="EcoBright.Text.InputText">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="EcoBright.Text.SectionLabel">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="EcoBright.Text.Chip">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="EcoBright.Text.AuthTitle">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="EcoBright.Text.AuthSubtitle">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+    <style name="EcoBright.Text.AuthSmall">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/text_caption</item>
+    </style>
+
+    <style name="EcoBright.Text.AuthLink">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_link</item>
+    </style>
+
+    <style name="EcoBright.Text.MiniLabel">
+        <item name="android:textSize">11sp</item>
+        <item name="android:textColor">@color/text_caption</item>
+    </style>
+
+    <style name="EcoBright.Text.MiniMetric">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="EcoBright.Text.Timer">
+        <item name="android:textSize">32sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:letterSpacing">0.05</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="EcoBright.Text.Metric">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="EcoBright.Text.SubTitle">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+    <style name="EcoBright.Text.Highlight">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/ecobright_primary</item>
+    </style>
+
+    <!-- EcoBright EditText -->
+    <style name="EcoBright.EditText.Auth">
+        <item name="android:textColor">@color/input_text</item>
+        <item name="android:textColorHint">@color/input_hint</item>
+    </style>
+
+    <!-- EcoBright Cards -->
+    <style name="EcoBright.Card">
+        <item name="android:background">@drawable/bg_card</item>
+        <item name="android:padding">@dimen/card_padding</item>
+    </style>
+
+    <style name="EcoBright.Card.Small">
+        <item name="android:background">@drawable/bg_card</item>
+        <item name="android:padding">10dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:orientation">vertical</item>
+    </style>
+
+    <style name="EcoBright.AnalyticsCard">
+        <item name="android:background">@drawable/bg_auth_card</item>
+        <item name="android:padding">@dimen/card_padding</item>
+        <item name="android:layout_marginTop">@dimen/space_small</item>
+    </style>
+
+    <style name="EcoBright.EnvironmentMetricCard">
+        <item name="android:background">@drawable/bg_card</item>
+        <item name="android:padding">10dp</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="EcoBright.MetricBox">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:background">@drawable/bg_auth_card</item>
+        <item name="android:padding">@dimen/card_padding</item>
+        <item name="android:layout_margin">@dimen/space_xsmall</item>
+        <item name="android:gravity">center</item>
+        <item name="android:orientation">vertical</item>
+    </style>
+
+    <!-- EcoBright Buttons -->
+    <style name="EcoBright.Button.Primary">
+        <item name="android:background">@drawable/bg_button_primary</item>
+        <item name="android:textColor">@color/button_primary_text</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="EcoBright.Button.Icon">
+        <item name="android:layout_width">36dp</item>
+        <item name="android:layout_height">36dp</item>
+        <item name="android:background">@drawable/bg_icon_container</item>
+        <item name="android:padding">8dp</item>
+    </style>
+
+    <style name="EcoBright.Button.IconLarge">
+        <item name="android:layout_width">@dimen/timer_button_large_size</item>
+        <item name="android:layout_height">@dimen/timer_button_large_size</item>
+        <item name="android:background">@drawable/bg_icon_container</item>
+        <item name="android:padding">14dp</item>
+    </style>
+
+    <!-- EcoBright Rows / Chips -->
+    <style name="EcoBright.CategoryChip">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/bg_chip</item>
+        <item name="android:padding">6dp</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="EcoBright.AchievementRow">
+        <item name="android:orientation">horizontal</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:padding">8dp</item>
+    </style>
+
+    <style name="EcoBright.MetricRow">
+        <item name="android:orientation">horizontal</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:padding">8dp</item>
+    </style>
+
+    <style name="EcoBright.SettingRow">
+        <item name="android:orientation">horizontal</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:padding">8dp</item>
+    </style>
+
+    <style name="EcoBright.BottomNavItem">
+        <item name="android:textSize">10sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+    <style name="EcoBright.MiniMetric">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+</resources>

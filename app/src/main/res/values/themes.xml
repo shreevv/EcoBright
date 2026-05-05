@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base Theme -->
+    <style name="Theme.EcoBright" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <!-- Primary Colors -->
+        <item name="colorPrimary">@color/ecobright_primary</item>
+        <item name="colorPrimaryVariant">@color/ecobright_primary_dark</item>
+        <item name="colorOnPrimary">@color/text_inverse</item>
+
+        <!-- Accent -->
+        <item name="colorSecondary">@color/ecobright_accent</item>
+        <item name="colorOnSecondary">@color/text_inverse</item>
+
+        <!-- Background -->
+        <item name="android:colorBackground">@color/background_dark</item>
+
+        <!-- Status Bar -->
+        <item name="android:statusBarColor">@color/background_dark</item>
+
+        <!-- Navigation Bar -->
+        <item name="android:navigationBarColor">@color/background_dark_secondary</item>
+
+        <!-- Text -->
+        <item name="android:textColor">@color/text_primary</item>
+
+    </style>
+
+    <!-- Optional Light Theme (Future Ready) -->
+    <style name="Theme.EcoBright.Light" parent="Theme.MaterialComponents.Light.NoActionBar">
+
+        <item name="colorPrimary">@color/ecobright_primary</item>
+        <item name="colorPrimaryVariant">@color/ecobright_primary_dark</item>
+        <item name="colorSecondary">@color/ecobright_accent</item>
+
+        <item name="android:colorBackground">@color/text_primary</item>
+        <item name="android:textColor">@color/background_dark</item>
+
+    </style>
+
+</resources>

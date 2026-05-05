@@ -1,0 +1,4 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/background_status_strip" />
+    <corners android:radius="@dimen/input_corner_radius" />
+</shape>

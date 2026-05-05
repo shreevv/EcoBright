@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_focus_night"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="@dimen/screen_padding">
+
+    <TextView
+        android:id="@+id/tv_aura_title"
+        style="@style/EcoBright.Text.Title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/aura" />
+
+    <TextView
+        android:id="@+id/tv_aura_noise_value"
+        style="@style/EcoBright.Text.Timer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_medium"
+        android:text="@string/microphone_idle_message" />
+
+    <TextView
+        android:id="@+id/tv_aura_noise_status"
+        style="@style/EcoBright.Text.SubTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_small"
+        android:text="@string/noise_status_placeholder" />
+
+    <TextView
+        android:id="@+id/tv_aura_current_sound"
+        style="@style/EcoBright.Text.SectionLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_large"
+        android:text="@string/sound_default_name" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_medium"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <ImageButton
+            android:id="@+id/btn_aura_previous_sound"
+            style="@style/EcoBright.Button.Icon"
+            android:layout_width="@dimen/touch_target_size"
+            android:layout_height="@dimen/touch_target_size"
+            android:contentDescription="@string/cd_previous_sound"
+            android:src="@drawable/arrow_back" />
+
+        <ImageButton
+            android:id="@+id/btn_aura_play"
+            style="@style/EcoBright.Button.Icon"
+            android:layout_width="@dimen/touch_target_size"
+            android:layout_height="@dimen/touch_target_size"
+            android:layout_marginStart="@dimen/space_small"
+            android:contentDescription="@string/cd_play_sound"
+            android:src="@drawable/play" />
+
+        <ImageButton
+            android:id="@+id/btn_aura_pause"
+            style="@style/EcoBright.Button.Icon"
+            android:layout_width="@dimen/touch_target_size"
+            android:layout_height="@dimen/touch_target_size"
+            android:layout_marginStart="@dimen/space_small"
+            android:contentDescription="@string/cd_pause_sound"
+            android:src="@drawable/pause" />
+
+        <ImageButton
+            android:id="@+id/btn_aura_stop"
+            style="@style/EcoBright.Button.Icon"
+            android:layout_width="@dimen/touch_target_size"
+            android:layout_height="@dimen/touch_target_size"
+            android:layout_marginStart="@dimen/space_small"
+            android:contentDescription="@string/cd_stop_sound"
+            android:src="@drawable/stop" />
+
+        <ImageButton
+            android:id="@+id/btn_aura_next_sound"
+            style="@style/EcoBright.Button.Icon"
+            android:layout_width="@dimen/touch_target_size"
+            android:layout_height="@dimen/touch_target_size"
+            android:layout_marginStart="@dimen/space_small"
+            android:contentDescription="@string/cd_next_sound"
+            android:src="@drawable/arrow_forward" />
+
+    </LinearLayout>
+
+</LinearLayout>

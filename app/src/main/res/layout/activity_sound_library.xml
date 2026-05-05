@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/sound_library_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_focus_night"
+    android:orientation="vertical"
+    tools:context=".SoundLibraryActivity">
+
+    <LinearLayout
+        android:id="@+id/sound_library_content"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:padding="@dimen/screen_padding">
+
+        <LinearLayout
+            android:id="@+id/sound_library_header"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_auth_card"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="@dimen/card_padding">
+
+            <ImageView
+                android:layout_width="@dimen/dashboard_icon_container_size"
+                android:layout_height="@dimen/dashboard_icon_container_size"
+                android:background="@drawable/bg_icon_container"
+                android:contentDescription="@string/cd_sound_library"
+                android:padding="@dimen/space_medium"
+                android:src="@drawable/music_note" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_medium"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/EcoBright.Text.Title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/sound_library_title" />
+
+                <TextView
+                    android:id="@+id/tv_sound_library_subtitle"
+                    style="@style/EcoBright.Text.Caption"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_xsmall"
+                    android:text="@string/sound_library_subtitle" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    <!-- CURRENT SOUND CARD -->
+        <LinearLayout
+            android:id="@+id/current_sound_card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_medium"
+            android:background="@drawable/bg_auth_card"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="@dimen/card_padding">
+
+        <ImageView
+            android:id="@+id/img_current_sound"
+            android:layout_width="@dimen/icon_large"
+            android:layout_height="@dimen/icon_large"
+            android:contentDescription="@string/cd_current_sound"
+            android:src="@drawable/waves" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/space_small"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_current_sound_label"
+                style="@style/EcoBright.Text.SectionLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/current_sound" />
+
+            <TextView
+                android:id="@+id/tv_current_sound_name"
+                style="@style/EcoBright.Text.SubTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/sound_default_name" />
+
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/btn_current_sound_play"
+            android:layout_width="@dimen/touch_target_size"
+            android:layout_height="@dimen/touch_target_size"
+            android:background="@drawable/bg_icon_container"
+            android:contentDescription="@string/cd_play_sound"
+            android:padding="@dimen/icon_button_padding"
+            android:src="@drawable/play" />
+
+        <ImageButton
+            android:id="@+id/btn_current_sound_pause"
+            android:layout_width="@dimen/touch_target_size"
+            android:layout_height="@dimen/touch_target_size"
+            android:layout_marginStart="@dimen/space_small"
+            android:background="@drawable/bg_icon_container"
+            android:contentDescription="@string/cd_pause_sound"
+            android:padding="@dimen/icon_button_padding"
+            android:src="@drawable/pause" />
+
+        </LinearLayout>
+
+    <!-- CATEGORY SCROLL -->
+        <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_medium"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                style="@style/EcoBright.CategoryChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:drawableStart="@drawable/forest"
+                android:text="@string/category_nature" />
+
+            <TextView
+                style="@style/EcoBright.CategoryChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_small"
+                android:drawableStart="@drawable/water_drop"
+                android:text="@string/category_water" />
+
+            <TextView
+                style="@style/EcoBright.CategoryChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_small"
+                android:drawableStart="@drawable/local_cafe"
+                android:text="@string/category_cafe" />
+
+            <TextView
+                style="@style/EcoBright.CategoryChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_small"
+                android:drawableStart="@drawable/local_fire_department"
+                android:text="@string/category_fire" />
+
+        </LinearLayout>
+
+        </HorizontalScrollView>
+
+    <!-- ✅ FIXED LISTVIEW -->
+        <ListView
+            android:id="@+id/list_sounds"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="@dimen/space_medium"
+            android:layout_weight="1"
+            android:clipToPadding="false"
+            android:divider="@android:color/transparent"
+            android:dividerHeight="@dimen/list_divider_height"
+            android:listSelector="@android:color/transparent"
+            android:paddingBottom="@dimen/space_medium" />
+
+    </LinearLayout>
+
+    <include
+        layout="@layout/include_bottom_navigation" />
+
+</LinearLayout>
